@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json.schemastore.org/web-manifest",
+  "short_name": "Artesanato SC",
+  "name": "Artesanato SC - Diretório de Artesãos Catarinenses",
+  "description": "Encontre artesãos, ateliês e oficinas em Santa Catarina.",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "imagens/icone192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "imagens/icone512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "background_color": "#0a0a0a",
+  "theme_color": "#001a33",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "categories": ["lifestyle", "shopping", "business"],
+  "related_applications": [],
+  "prefer_related_applications": false
+}

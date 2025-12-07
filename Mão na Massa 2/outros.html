@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Artesanato SC - Outros Ofícios Catarinenses</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Artesãos diversos em Santa Catarina. Encontre joalheiros, cesteiros e vidreiros!">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+  <!-- CSS Personalizado -->
+  <link rel="stylesheet" href="estilos.css">
+  <!-- Axios -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <!-- Manifest PWA -->
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-brush"></i> Artesanato na Mão SC
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="ceramica.html">
+              <i class="bi bi-cup"></i> Cerâmica
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="textil.html">
+              <i class="bi bi-scissors"></i> Têxtil
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="madeira.html">
+              <i class="bi bi-tree"></i> Madeira
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="outros.html">
+              <i class="bi bi-stars"></i> Outros
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contato.html">
+              <i class="bi bi-envelope"></i> Contato
+            </a>
+          </li>
+
+          <li id="installAppBt" class="nav-item collapse">
+            <hr />
+            <a class="nav-link" href="#" onclick="installApp()">
+              <i class="bi bi-download"></i> Instalar APP
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Conteúdo Principal -->
+  <main class="flex-grow-1 conteudo-com-navbar">
+    <div class="container py-4">
+      <div class="hero-bg text-center">
+        <h1 class="display-5 fw-bold mb-3"><i class="bi bi-stars"></i> Outros Ofícios Catarinenses</h1>
+        <p class="lead">Diversidade de técnicas e materiais na cultura artesanal catarinense</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <h3 class="text-primary mb-3">Variedade de Técnicas</h3>
+          <p>Santa Catarina possui uma rica diversidade de técnicas artesanais que refletem as diferentes influências culturais do estado. Da joalheria à cestaria, cada região desenvolveu suas especialidades.</p>
+          
+          <h4 class="text-primary mt-4 mb-3">Influências Culturais</h4>
+          <ul>
+            <li><strong>Influência açoriana:</strong> Rendas de bilro e cerâmica utilitária</li>
+            <li><strong>Influência alemã:</strong> Tecelagem e marcenaria de precisão</li>
+            <li><strong>Influência italiana:</strong> Entalhe em madeira e trabalhos em pedra</li>
+            <li><strong>Influência indígena:</strong> Cestaria e arte plumária</li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-4">
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title text-primary"><i class="bi bi-info-circle"></i> Curiosidade</h5>
+              <p class="card-text">As rendas de bilro da Ilha de Santa Catarina são patrimônio cultural imaterial do estado, com técnicas preservadas há séculos.</p>
+              <p class="card-text">A cestaria do Vale do Itajaí utiliza fibras naturais da região, como taquara e cipó.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="text-primary mt-5 mb-4">Artesãos Diversos</h3>
+      
+      <div id="cards-outros" class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+        <!-- Cards serão carregados via JavaScript -->
+      </div>
+      
+      <div class="text-center mt-5">
+        <a href="index.html" class="btn btn-secondary">
+          <i class="bi bi-arrow-left"></i> Voltar para Página Inicial
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Rodapé Padronizado -->
+  <footer class="mt-auto" style="background-color: var(--cor-azul-escuro); border-top: 2px solid var(--cor-azul);">
+    <div class="container py-4">
+      <div class="row">
+        <div class="col-md-6">
+          <h5 class="text-primary"><i class="bi bi-brush"></i> Artesanato SC</h5>
+          <p class="mb-0">Valorizando a cultura artesanal catarinense</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h6 class="text-primary mb-3">Categorias</h6>
+          <ul class="list-unstyled">
+            <li><a href="ceramica.html" class="footer-link mb-2 d-block"><i class="bi bi-cup me-1"></i> Cerâmica</a></li>
+            <li><a href="textil.html" class="footer-link mb-2 d-block"><i class="bi bi-scissors me-1"></i> Têxtil</a></li>
+            <li><a href="madeira.html" class="footer-link mb-2 d-block"><i class="bi bi-tree me-1"></i> Madeira</a></li>
+            <li><a href="outros.html" class="footer-link mb-2 d-block"><i class="bi bi-stars me-1"></i> Outros Ofícios</a></li>
+          </ul>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p class="mb-0">
+            <a href="contato.html" class="text-primary text-decoration-none me-3">Contato</a>
+            <a href="index.html" class="text-primary text-decoration-none">Início</a>
+          </p>
+          <p class="mt-2 mb-0">
+            <small class="text-muted">&copy; 2025 Artesanato na Mão SC. Todos os direitos reservados.</small>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Script Principal -->
+  <script src="script.js"></script>
+  <script>
+    // Carregar artesãos de outros ofícios
+    function carregarArtesaosOutros() {
+      const container = document.getElementById('cards-outros');
+      container.innerHTML = '';
+      
+      // Filtrar apenas artesãos de outros ofícios
+      const artesaosOutros = artesaosData.filter(artesao => artesao.categoria === 'outros');
+      
+      artesaosOutros.forEach(artesao => {
+        const card = document.createElement('div');
+        card.className = 'col';
+        card.innerHTML = `
+          <div class="card card-artesao h-100" onclick="abrirDetalhesPagina(${artesao.id})">
+            <div class="card-img-container">
+              <img src="${artesao.imagem}" alt="${artesao.nome}">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">
+                ${artesao.nome} 
+                ${artesao.destaque ? '<span class="badge bg-warning float-end"><i class="bi bi-star"></i> Destaque</span>' : ''}
+              </h5>
+              <p class="card-text">
+                <i class="bi bi-geo-alt"></i> ${artesao.localizacao}
+              </p>
+              <p class="card-text">
+                ${artesao.avaliacao} <i class="bi bi-star-fill text-warning"></i> 
+                <small class="text-muted">(${artesao.quantidadeAvaliacoes} avaliações)</small>
+              </p>
+              <div class="mb-2">
+                ${artesao.oficios.map(oficio => 
+                  `<span class="badge bg-success badge-oficio me-1 mb-1">${oficio}</span>`
+                ).join('')}
+              </div>
+              <p class="card-text text-truncate">
+                <small>${artesao.descricao.substring(0, 80)}...</small>
+              </p>
+            </div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+    
+    // Abrir detalhes do artesão
+    function abrirDetalhesPagina(id) {
+      const artesao = artesaosData.find(a => a.id === id);
+      
+      if (!artesao) {
+        alert("Artesão não encontrado!");
+        return;
+      }
+      
+      // Criar modal com detalhes do artesão
+      const modalHTML = `
+        <div class="modal fade" id="modalDetalhes" tabindex="-1" aria-labelledby="modalDetalhesLabel" aria-hidden="true">
+          <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content" style="background-color: var(--cor-preto-claro); color: var(--cor-texto); border: 1px solid var(--cor-azul);">
+              <div class="modal-header" style="border-bottom: 1px solid var(--cor-azul);">
+                <h5 class="modal-title text-primary" id="modalDetalhesLabel">
+                  <i class="bi bi-person-circle"></i> ${artesao.nome}
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <div class="row g-4">
+                  <div class="col-md-5 text-center">
+                    <img src="${artesao.imagem}" class="img-fluid rounded shadow" alt="${artesao.nome}" style="max-height: 250px; object-fit: cover;">
+                    <div class="mt-3">
+                      <p class="text-muted"><i class="bi bi-geo-alt"></i> ${artesao.localizacao}</p>
+                      <div class="mb-3">
+                        <span class="display-6 text-warning">${artesao.avaliacao}</span>
+                        <i class="bi bi-star-fill text-warning fs-4"></i>
+                        <small class="text-muted">(${artesao.quantidadeAvaliacoes} avaliações)</small>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="col-md-7">
+                    <div class="mb-4">
+                      <h6 class="text-primary"><i class="bi bi-info-circle"></i> Sobre</h6>
+                      <p>${artesao.descricao}</p>
+                    </div>
+                    
+                    <div class="row mb-4">
+                      <div class="col-md-6">
+                        <h6 class="text-primary"><i class="bi bi-briefcase"></i> Ofícios</h6>
+                        <div>
+                          ${artesao.oficios.map(oficio => 
+                            `<span class="badge bg-success me-1 mb-1">${oficio}</span>`
+                          ).join('')}
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <h6 class="text-primary"><i class="bi bi-geo-alt"></i> Localização</h6>
+                        <p>${artesao.endereco}</p>
+                        <p><small><strong>Horário:</strong> ${artesao.atendimento}</small></p>
+                      </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                      <h6 class="text-primary"><i class="bi bi-telephone"></i> Contato</h6>
+                      <p><i class="bi bi-phone"></i> <strong>Telefone:</strong> ${artesao.contato}</p>
+                      <p><i class="bi bi-envelope"></i> <strong>Email:</strong> ${artesao.email}</p>
+                      ${artesao.instagram ? 
+                        `<p><i class="bi bi-instagram"></i> <strong>Instagram:</strong> ${artesao.instagram}</p>` : ''}
+                    </div>
+                    
+                    <div class="d-grid gap-2 d-md-flex">
+                      <button class="btn btn-success flex-fill" onclick="window.location.href='tel:${artesao.contato}'">
+                        <i class="bi bi-telephone"></i> Ligar
+                      </button>
+                      <button class="btn btn-primary flex-fill" onclick="window.location.href='https://wa.me/55${artesao.contato.replace(/\D/g, '')}'">
+                        <i class="bi bi-whatsapp"></i> WhatsApp
+                      </button>
+                      ${artesao.instagram ? 
+                        `<button class="btn btn-instagram flex-fill" style="background: linear-gradient(45deg, #405de6, #5851db, #833ab4, #c13584, #e1306c, #fd1d1d); color: white;" 
+                                onclick="window.open('https://instagram.com/${artesao.instagram.replace('@', '')}', '_blank')">
+                          <i class="bi bi-instagram"></i> Instagram
+                        </button>` : ''}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+      
+      // Remover modal anterior se existir
+      const modalAnterior = document.getElementById('modalDetalhes');
+      if (modalAnterior) {
+        modalAnterior.remove();
+      }
+      
+      // Adicionar novo modal ao body
+      document.body.insertAdjacentHTML('beforeend', modalHTML);
+      
+      // Mostrar modal
+      const modal = new bootstrap.Modal(document.getElementById('modalDetalhes'));
+      modal.show();
+    }
+    
+    // Carregar artesãos ao abrir a página
+    document.addEventListener('DOMContentLoaded', function() {
+      carregarArtesaosOutros();
+      
+      // Configurar PWA
+      if ('serviceWorker' in navigator) {  
+        navigator.serviceWorker.register("./service-worker.js");
+      }
+      
+      var pedidoInstalacao;
+      window.addEventListener('beforeinstallprompt', function(installPrompt) {
+        if(installPrompt){
+          document.getElementById("installAppBt").classList.remove('collapse');
+          pedidoInstalacao = installPrompt;
+        }
+      });
+      
+      window.installApp = function() {
+        if(pedidoInstalacao) {
+          pedidoInstalacao.prompt();
+          pedidoInstalacao.userChoice.then(choice => {
+            if(choice.outcome === 'accepted') {
+              console.log('Usuário instalou o PWA');
+            }
+            pedidoInstalacao = null;
+          });
+        }
+      };
+    });
+  </script>
+</body>
+</html>

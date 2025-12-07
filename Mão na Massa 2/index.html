@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Artesanato na Mão SC - Encontre Artesãos Catarinenses</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Diretório de artesãos de Santa Catarina. Encontre ateliês e oficinas locais!">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+  <!-- CSS Personalizado -->
+  <link rel="stylesheet" href="estilos.css">
+  <!-- Manifest PWA -->
+  <link rel="manifest" href="manifest.json">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <!-- Navbar (Igual para todas as páginas) -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-brush"></i> Artesanato na Mão SC</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="ceramica.html"><i class="bi bi-cup"></i> Cerâmica</a></li>
+          <li class="nav-item"><a class="nav-link" href="textil.html"><i class="bi bi-scissors"></i> Têxtil</a></li>
+          <li class="nav-item"><a class="nav-link" href="madeira.html"><i class="bi bi-tree"></i> Madeira</a></li>
+          <li class="nav-item"><a class="nav-link" href="outros.html"><i class="bi bi-stars"></i> Outros</a></li>
+          <li class="nav-item"><a class="nav-link" href="contato.html"><i class="bi bi-envelope"></i> Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Conteúdo Principal -->
+  <main class="flex-grow-1 conteudo-com-navbar">
+    <div class="container py-4">
+      <div class="hero-bg text-center">
+        <h1 class="display-5 fw-bold mb-3">Artesanato na Mão SC</h1>
+        <p class="lead mb-4">Encontre artesãos, ateliês e oficinas em Santa Catarina</p>
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <div class="input-group">
+              <input type="text" id="buscaInput" class="form-control" placeholder="Buscar artesão, ofício ou cidade..." onkeyup="filtrarArtesanos(this.value)">
+              <button class="btn btn-success" type="button" onclick="filtrarArtesanos(document.getElementById('buscaInput').value)"><i class="bi bi-search"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Container onde os cards serão renderizados pelo script.js -->
+      <div id="tela-home" class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+          <!-- Os cards serão inseridos aqui via JavaScript -->
+      </div>
+    </div>
+  </main>
+
+  <!-- Rodapé (Estrutura similar para todas) -->
+  <footer class="mt-auto py-4" style="background-color: var(--cor-azul-escuro); border-top: 2px solid var(--cor-azul);">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h5 class="text-primary"><i class="bi bi-brush"></i> Artesanato na Mão SC</h5>
+          <p class="mb-0">Valorizando a cultura artesanal catarinense</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p class="mb-0">
+            <a href="cadastro.html" class="text-primary text-decoration-none me-3"><i class="bi bi-person-plus"></i> Cadastro</a>
+            <a href="index.html" class="text-primary text-decoration-none"><i class="bi bi-house"></i> Início</a>
+          </p>
+          <p class="mt-2 mb-0"><small class="text-muted">&copy; 2025 Artesanato na Mão SC.</small></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS e script.js CENTRALIZADO -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

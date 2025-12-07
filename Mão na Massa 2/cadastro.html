@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Artesanato na Mão SC - Cadastro de Artesãos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cadastre-se gratuitamente como artesão catarinense no nosso diretório!">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+  <!-- CSS Personalizado -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-brush"></i> Artesanato na Mão SC
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="ceramica.html">
+              <i class="bi bi-cup"></i> Cerâmica
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="textil.html">
+              <i class="bi bi-scissors"></i> Têxtil
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="madeira.html">
+              <i class="bi bi-tree"></i> Madeira
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="outros.html">
+              <i class="bi bi-stars"></i> Outros
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contato.html">
+              <i class="bi bi-envelope"></i> Contato
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Conteúdo Principal -->
+  <main class="flex-grow-1 conteudo-com-navbar">
+    <div class="container py-4">
+      <div class="hero-bg text-center mb-5">
+        <h1 class="display-5 fw-bold mb-3"><i class="bi bi-person-plus"></i> Cadastro de Artesãos</h1>
+        <p class="lead">Cadastre-se gratuitamente no maior diretório de artesãos de Santa Catarina</p>
+      </div>
+      
+      <div class="row">
+        <div class="col-lg-8 mb-4">
+          <div class="card h-100 shadow">
+            <div class="card-body">
+              <h3 class="card-title text-primary mb-4"><i class="bi bi-clipboard-check"></i> Formulário de Cadastro</h3>
+              
+              <div class="alert alert-info mb-4">
+                <h5 class="alert-heading"><i class="bi bi-info-circle"></i> Informações Importantes</h5>
+                <p class="mb-0">Todos os campos são obrigatórios. Seu cadastro será analisado e em até 48h você receberá uma confirmação por email.</p>
+              </div>
+              
+              <form id="formCadastro">
+                <h5 class="text-primary mb-3"><i class="bi bi-person-circle"></i> Dados Pessoais</h5>
+                
+                <div class="row mb-3">
+                  <div class="col-md-6">
+                    <label for="nomeCompleto" class="form-label">Nome Completo *</label>
+                    <input type="text" class="form-control" id="nomeCompleto" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="apelido" class="form-label">Nome Artístico/Ateliê (opcional)</label>
+                    <input type="text" class="form-control" id="apelido" placeholder="Ex: Ateliê Argila Viva">
+                  </div>
+                </div>
+                
+                <div class="row mb-3">
+                  <div class="col-md-6">
+                    <label for="emailCadastro" class="form-label">Email *</label>
+                    <input type="email" class="form-control" id="emailCadastro" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="telefoneCadastro" class="form-label">Telefone/WhatsApp *</label>
+                    <input type="tel" class="form-control" id="telefoneCadastro" required placeholder="(48) 99999-9999">
+                  </div>
+                </div>
+                
+                <h5 class="text-primary mt-4 mb-3"><i class="bi bi-geo-alt"></i> Localização</h5>
+                
+                <div class="row mb-3">
+                  <div class="col-md-6">
+                    <label for="cidadeCadastro" class="form-label">Cidade *</label>
+                    <input type="text" class="form-control" id="cidadeCadastro" required placeholder="Ex: Florianópolis">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="regiao" class="form-label">Região de Santa Catarina *</label>
+                    <select class="form-select" id="regiao" required>
+                      <option value="" selected disabled>Selecione sua região</option>
+                      <option value="grande-florianopolis">Grande Florianópolis</option>
+                      <option value="norte">Norte/Nordeste</option>
+                      <option value="vale-do-itajai">Vale do Itajaí</option>
+                      <option value="serra">Serra Catarinense</option>
+                      <option value="oeste">Oeste</option>
+                      <option value="sul">Sul</option>
+                    </select>
+                  </div>
+                </div>
+                
+                <div class="mb-3">
+                  <label for="endereco" class="form-label">Endereço Completo</label>
+                  <input type="text" class="form-control" id="endereco" placeholder="Rua, número, bairro">
+                </div>
+                
+                <h5 class="text-primary mt-4 mb-3"><i class="bi bi-briefcase"></i> Tipo de Artesanato</h5>
+                
+                <div class="row mb-3">
+                  <div class="col-md-6">
+                    <label for="categoria" class="form-label">Categoria Principal *</label>
+                    <select class="form-select" id="categoria" required>
+                      <option value="" selected disabled>Selecione a categoria</option>
+                      <option value="ceramica">Cerâmica e Barro</option>
+                      <option value="textil">Têxtil e Costura</option>
+                      <option value="madeira">Madeira e Marcenaria</option>
+                      <option value="joalheria">Joalheria</option>
+                      <option value="cestaria">Cestaria</option>
+                      <option value="vidro">Vidro</option>
+                      <option value="outros">Outros</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="especialidade" class="form-label">Especialidade *</label>
+                    <input type="text" class="form-control" id="especialidade" required placeholder="Ex: Cerâmica no torno, Bordado rendendê">
+                  </div>
+                </div>
+                
+                <div class="mb-4">
+                  <label for="oficios" class="form-label">Ofícios/ Técnicas (separados por vírgula) *</label>
+                  <input type="text" class="form-control" id="oficios" required placeholder="Ex: Cerâmica, Torno, Queima a lenha">
+                  <small class="text-muted">Máximo 5 técnicas principais</small>
+                </div>
+                
+                <div class="mb-4">
+                  <label for="descricao" class="form-label">Descrição do seu trabalho *</label>
+                  <textarea class="form-control" id="descricao" rows="4" required placeholder="Descreva seu trabalho, técnicas utilizadas, inspirações..."></textarea>
+                </div>
+                
+                <div class="mb-4">
+                  <label class="form-label">Possui redes sociais para divulgação?</label>
+                  <div class="row">
+                    <div class="col-md-6 mb-2">
+                      <input type="text" class="form-control" id="instagram" placeholder="Instagram (ex: @seuusuario)">
+                    </div>
+                    <div class="col-md-6">
+                      <input type="text" class="form-control" id="facebook" placeholder="Facebook">
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="mb-4">
+                  <label class="form-label">Como conheceu o Artesanato na Mão SC? *</label>
+                  <select class="form-select" id="conheceu" required>
+                    <option value="" selected disabled>Selecione uma opção</option>
+                    <option value="indicacao">Indicação</option>
+                    <option value="pesquisa">Pesquisa na internet</option>
+                    <option value="redes-sociais">Redes sociais</option>
+                    <option value="evento">Evento de artesanato</option>
+                    <option value="outro">Outro</option>
+                  </select>
+                </div>
+                
+                <div class="form-check mb-4">
+                  <input class="form-check-input" type="checkbox" id="termos" required>
+                  <label class="form-check-label" for="termos">
+                    Concordo com os <a href="#" data-bs-toggle="modal" data-bs-target="#modalTermos">Termos de Uso</a> e <a href="#" data-bs-toggle="modal" data-bs-target="#modalPrivacidade">Política de Privacidade</a> *
+                  </label>
+                </div>
+                
+                <div class="d-grid gap-2">
+                  <button type="submit" class="btn btn-success btn-lg">
+                    <i class="bi bi-check-circle"></i> Enviar Cadastro
+                  </button>
+                  <button type="reset" class="btn btn-secondary">
+                    <i class="bi bi-x-circle"></i> Limpar Formulário
+                  </button>
+                </div>
+                
+                <p class="text-muted mt-3 mb-0">
+                  <small><i class="bi bi-info-circle"></i> Campos marcados com * são obrigatórios</small>
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-4 mb-4">
+          <div class="card h-100 shadow">
+            <div class="card-body">
+              <h5 class="card-title text-primary"><i class="bi bi-star"></i> Vantagens do Cadastro</h5>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item" style="background-color: var(--cor-preto-claro);">
+                  <i class="bi bi-check-circle text-success me-2"></i> Divulgação gratuita
+                </li>
+                <li class="list-group-item" style="background-color: var(--cor-preto-claro);">
+                  <i class="bi bi-check-circle text-success me-2"></i> Perfil personalizado
+                </li>
+                <li class="list-group-item" style="background-color: var(--cor-preto-claro);">
+                  <i class="bi bi-check-circle text-success me-2"></i> Contato direto com clientes
+                </li>
+                <li class="list-group-item" style="background-color: var(--cor-preto-claro);">
+                  <i class="bi bi-check-circle text-success me-2"></i> Participação em eventos
+                </li>
+                <li class="list-group-item" style="background-color: var(--cor-preto-claro);">
+                  <i class="bi bi-check-circle text-success me-2"></i> Rede com outros artesãos
+                </li>
+                <li class="list-group-item" style="background-color: var(--cor-preto-claro);">
+                  <i class="bi bi-check-circle text-success me-2"></i> Sem custos ou comissões
+                </li>
+              </ul>
+              
+              <div class="mt-4">
+                <h5 class="text-primary"><i class="bi bi-clock"></i> Próximos Passos</h5>
+                <ol class="ps-3">
+                  <li class="mb-2">Preencha este formulário</li>
+                  <li class="mb-2">Aguarde nossa confirmação (até 48h)</li>
+                  <li class="mb-2">Envie fotos do seu trabalho</li>
+                  <li class="mb-2">Seu perfil será publicado</li>
+                  <li>Comece a receber contatos!</li>
+                </ol>
+              </div>
+              
+              <div class="mt-4">
+                <h5 class="text-primary"><i class="bi bi-question-circle"></i> Dúvidas?</h5>
+                <p class="mb-0">Entre em contato conosco:</p>
+                <p class="mb-0"><i class="bi bi-envelope"></i> cadastro@artesanatosc.com.br</p>
+                <p class="mb-0"><i class="bi bi-whatsapp"></i> (48) 3333-4444</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center mt-5">
+        <a href="contato.html" class="btn btn-secondary me-3">
+          <i class="bi bi-arrow-left"></i> Voltar para Contato
+        </a>
+        <a href="index.html" class="btn btn-primary">
+          <i class="bi bi-house"></i> Página Inicial
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modais para Termos e Privacidade -->
+  <div class="modal fade" id="modalTermos" tabindex="-1" aria-labelledby="modalTermosLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content" style="background-color: var(--cor-preto-claro); color: var(--cor-texto);">
+        <div class="modal-header" style="border-bottom: 1px solid var(--cor-azul);">
+          <h5 class="modal-title text-primary" id="modalTermosLabel">Termos de Uso</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <h6 class="text-primary">1. Aceitação dos Termos</h6>
+          <p>Ao se cadastrar no Artesanato na Mão SC, você concorda com estes termos de uso.</p>
+          
+          <h6 class="text-primary mt-3">2. Uso do Serviço</h6>
+          <p>O cadastro é gratuito para artesãos catarinenses. Você é responsável pelas informações fornecidas.</p>
+          
+          <h6 class="text-primary mt-3">3. Direitos e Obrigações</h6>
+          <p>Você mantém os direitos sobre suas obras e imagens, mas autoriza sua divulgação no site.</p>
+          
+          <h6 class="text-primary mt-3">4. Modificações</h6>
+          <p>Podemos alterar estes termos a qualquer momento. Alterações serão comunicadas por email.</p>
+        </div>
+        <div class="modal-footer" style="border-top: 1px solid var(--cor-azul);">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalPrivacidade" tabindex="-1" aria-labelledby="modalPrivacidadeLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content" style="background-color: var(--cor-preto-claro); color: var(--cor-texto);">
+        <div class="modal-header" style="border-bottom: 1px solid var(--cor-azul);">
+          <h5 class="modal-title text-primary" id="modalPrivacidadeLabel">Política de Privacidade</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <h6 class="text-primary">1. Coleta de Dados</h6>
+          <p>Coletamos apenas dados necessários para o cadastro e divulgação do seu trabalho.</p>
+          
+          <h6 class="text-primary mt-3">2. Uso das Informações</h6>
+          <p>Suas informações serão usadas apenas para fins de divulgação no diretório e contato.</p>
+          
+          <h6 class="text-primary mt-3">3. Segurança</h6>
+          <p>Seus dados são armazenados com segurança e não são compartilhados com terceiros sem sua autorização.</p>
+          
+          <h6 class="text-primary mt-3">4. Seus Direitos</h6>
+          <p>Você pode solicitar a exclusão ou alteração de seus dados a qualquer momento.</p>
+        </div>
+        <div class="modal-footer" style="border-top: 1px solid var(--cor-azul);">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rodapé Padronizado -->
+  <footer class="mt-auto py-4" style="background-color: var(--cor-azul-escuro); border-top: 2px solid var(--cor-azul);">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h5 class="text-primary"><i class="bi bi-brush"></i> Artesanato na Mão SC</h5>
+          <p class="mb-0">Valorizando a cultura artesanal catarinense</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p class="mt-2 mb-0">
+            <small class="text-muted">&copy; 2025 Artesanato na Mão SC. Todos os direitos reservados.</small>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Formulário de cadastro
+    document.getElementById('formCadastro').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // Captura os dados do formulário
+      const nomeCompleto = document.getElementById('nomeCompleto').value;
+      const email = document.getElementById('emailCadastro').value;
+      const telefone = document.getElementById('telefoneCadastro').value;
+      const cidade = document.getElementById('cidadeCadastro').value;
+      const especialidade = document.getElementById('especialidade').value;
+      
+      // Simulação de envio
+      alert(`Cadastro enviado com sucesso!\n\nObrigado, ${nomeCompleto}!\n\nSeu cadastro como artesão de ${especialidade} em ${cidade} foi recebido.\n\nEntraremos em contato em até 48h no email: ${email}\n\nEnquanto isso, você pode:\n1. Enviar fotos do seu trabalho para cadastro@artesanatosc.com.br\n2. Seguir nosso Instagram: @artesanatonaomaosc`);
+      
+      // Limpar formulário
+      this.reset();
+    });
+    
+    // Máscara para telefone
+    document.getElementById('telefoneCadastro').addEventListener('input', function(e) {
+      let value = e.target.value.replace(/\D/g, '');
+      if (value.length > 10) {
+        value = value.replace(/^(\d{2})(\d{5})(\d{4}).*/, '($1) $2-$3');
+      } else if (value.length > 6) {
+        value = value.replace(/^(\d{2})(\d{4})(\d{0,4}).*/, '($1) $2-$3');
+      } else if (value.length > 2) {
+        value = value.replace(/^(\d{2})(\d{0,5})/, '($1) $2');
+      } else if (value.length > 0) {
+        value = value.replace(/^(\d*)/, '($1');
+      }
+      e.target.value = value;
+    });
+  </script>
+</body>
+</html>
